@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.louvain/louvain",
+  "title": "Louvain",
+  "description": "Your company's AI memory: checked, cited answers from mail, chat, docs and meetings, fenced to you.",
+  "version": "1.1.0",
+  "websiteUrl": "https://louvain.ai/docs/agents",
+  "repository": {
+    "url": "https://github.com/louvain-ai/louvain-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://louvain.ai/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["800x800"]
+    },
+    {
+      "src": "https://louvain.ai/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://louvain.ai/api/mcp"
+    }
+  ]
+}
