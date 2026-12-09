@@ -7,7 +7,8 @@
   "websiteUrl": "https://louvain.ai/docs/agents",
   "repository": {
     "url": "https://github.com/louvain-ai/louvain-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1489201982"
   },
   "icons": [
     {
